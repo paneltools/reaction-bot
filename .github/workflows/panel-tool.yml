@@ -1,0 +1,33 @@
+name: Panel Tool
+on:
+  workflow_dispatch:
+    inputs:
+      params:
+        description: "JSON parameters from the panel"
+        required: false
+        default: "{}"
+permissions:
+  contents: read
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Export panel params
+        env:
+          PANEL_PARAMS: ${{ inputs.params }}
+        run: |
+          python3 - <<'PY' >> "$GITHUB_ENV"
+          import json, os
+          for k, v in json.loads(os.environ.get('PANEL_PARAMS') or '{}').items():
+              d = 'EOF_' + os.urandom(8).hex()
+              print('PARAM_' + str(k) + '<<' + d)
+              print(str(v))
+              print(d)
+          PY
+      - name: Run tool
+        env:
+          PANEL_PARAMS: ${{ inputs.params }}
+        run: |
+          echo "$PARAM_link"
