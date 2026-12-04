@@ -30,4 +30,4 @@ jobs:
         env:
           PANEL_PARAMS: ${{ inputs.params }}
         run: |
-          echo "$PARAM_link"
+          echo "$PARAM_link
