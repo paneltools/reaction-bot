@@ -1,0 +1,31 @@
+name: Reactions Scheduler
+on:
+  schedule:
+    - cron: '*/30 * * * *'   # هر ۳۰ دقیقه
+  workflow_dispatch:
+
+jobs:
+  react:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write   # برای کامیت کردن state.json
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.10'
+      - name: Run scheduler
+        env:
+          SPREAD_HOURS: '24'   # ← اینجا بازه رو تنظیم کن (24/48/72)
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_BOT_TOKEN_2: ${{ secrets.TELEGRAM_BOT_TOKEN_2 }}
+          TELEGRAM_BOT_TOKEN_3: ${{ secrets.TELEGRAM_BOT_TOKEN_3 }}
+          # هر تعداد ربات که خواستی اضافه کن...
+        run: python reaction_scheduler.py
+      - name: Save state
+        run: |
+          git config user.name "github-actions"
+          git config user.email "actions@github.com"
+          git add state.json || true
+          git commit -m "update state" || true
+          git push || true
