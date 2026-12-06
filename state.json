@@ -15,14 +15,6 @@
     {
       "chat_id": -1003928824879,
       "message_id": 2112,
-      "bot_key": "TELEGRAM_BOT_TOKEN_2",
-      "emoji": "👍",
-      "due_at": 1796540170.1677566,
-      "done": false
-    },
-    {
-      "chat_id": -1003928824879,
-      "message_id": 2112,
       "bot_key": "TELEGRAM_BOT_TOKEN_3",
       "emoji": "🎉",
       "due_at": 1796593311.5500412,
