@@ -55,14 +55,6 @@
     {
       "chat_id": -1003928824879,
       "message_id": 2411,
-      "bot_key": "TELEGRAM_BOT_TOKEN_2",
-      "emoji": "👍",
-      "due_at": 1797643748.208885,
-      "done": false
-    },
-    {
-      "chat_id": -1003928824879,
-      "message_id": 2411,
       "bot_key": "TELEGRAM_BOT_TOKEN_3",
       "emoji": "😁",
       "due_at": 1797687229.2824035,
@@ -94,22 +86,6 @@
     },
     {
       "chat_id": -1003928824879,
-      "message_id": 2413,
-      "bot_key": "TELEGRAM_BOT_TOKEN_2",
-      "emoji": "🤔",
-      "due_at": 1797646641.2873526,
-      "done": false
-    },
-    {
-      "chat_id": -1003928824879,
-      "message_id": 2413,
-      "bot_key": "TELEGRAM_BOT_TOKEN_3",
-      "emoji": "🔥",
-      "due_at": 1797637239.981935,
-      "done": false
-    },
-    {
-      "chat_id": -1003928824879,
       "message_id": 2414,
       "bot_key": "TELEGRAM_BOT_TOKEN",
       "emoji": "🔥",
@@ -122,14 +98,6 @@
       "bot_key": "TELEGRAM_BOT_TOKEN_2",
       "emoji": "❤️",
       "due_at": 1797687464.5137534,
-      "done": false
-    },
-    {
-      "chat_id": -1003928824879,
-      "message_id": 2414,
-      "bot_key": "TELEGRAM_BOT_TOKEN_3",
-      "emoji": "🔥",
-      "due_at": 1797639063.6201715,
       "done": false
     },
     {
@@ -246,22 +214,6 @@
     },
     {
       "chat_id": -1003928824879,
-      "message_id": 2420,
-      "bot_key": "TELEGRAM_BOT_TOKEN_2",
-      "emoji": "😁",
-      "due_at": 1797638571.3377101,
-      "done": false
-    },
-    {
-      "chat_id": -1003928824879,
-      "message_id": 2420,
-      "bot_key": "TELEGRAM_BOT_TOKEN_3",
-      "emoji": "👏",
-      "due_at": 1797638607.6603415,
-      "done": false
-    },
-    {
-      "chat_id": -1003928824879,
       "message_id": 2421,
       "bot_key": "TELEGRAM_BOT_TOKEN",
       "emoji": "👏",
@@ -314,14 +266,6 @@
       "bot_key": "TELEGRAM_BOT_TOKEN_3",
       "emoji": "❤️",
       "due_at": 1797661657.747003,
-      "done": false
-    },
-    {
-      "chat_id": -1003928824879,
-      "message_id": 2424,
-      "bot_key": "TELEGRAM_BOT_TOKEN",
-      "emoji": "🔥",
-      "due_at": 1797645611.7729466,
       "done": false
     },
     {
@@ -422,14 +366,6 @@
     },
     {
       "chat_id": -1003928824879,
-      "message_id": 2428,
-      "bot_key": "TELEGRAM_BOT_TOKEN_3",
-      "emoji": "🎉",
-      "due_at": 1797643855.6432416,
-      "done": false
-    },
-    {
-      "chat_id": -1003928824879,
       "message_id": 2429,
       "bot_key": "TELEGRAM_BOT_TOKEN",
       "emoji": "💯",
@@ -466,14 +402,6 @@
       "bot_key": "TELEGRAM_BOT_TOKEN_2",
       "emoji": "😁",
       "due_at": 1797655849.9758706,
-      "done": false
-    },
-    {
-      "chat_id": -1003928824879,
-      "message_id": 2430,
-      "bot_key": "TELEGRAM_BOT_TOKEN_3",
-      "emoji": "👏",
-      "due_at": 1797636404.9716246,
       "done": false
     }
   ],
