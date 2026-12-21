@@ -23,14 +23,6 @@
     {
       "chat_id": -1003928824879,
       "message_id": 2448,
-      "bot_key": "TELEGRAM_BOT_TOKEN",
-      "emoji": "🤔",
-      "due_at": 1797828210.4437654,
-      "done": false
-    },
-    {
-      "chat_id": -1003928824879,
-      "message_id": 2448,
       "bot_key": "TELEGRAM_BOT_TOKEN_3",
       "emoji": "😁",
       "due_at": 1797854780.6244226,
@@ -50,70 +42,6 @@
       "bot_key": "TELEGRAM_BOT_TOKEN_2",
       "emoji": "😁",
       "due_at": 1797843445.8091705,
-      "done": false
-    },
-    {
-      "chat_id": -1003928824879,
-      "message_id": 2450,
-      "bot_key": "TELEGRAM_BOT_TOKEN",
-      "emoji": "🔥",
-      "due_at": 1797818468.9302638,
-      "done": false
-    },
-    {
-      "chat_id": -1003928824879,
-      "message_id": 2450,
-      "bot_key": "TELEGRAM_BOT_TOKEN_2",
-      "emoji": "😁",
-      "due_at": 1797828168.239852,
-      "done": false
-    },
-    {
-      "chat_id": -1003928824879,
-      "message_id": 2450,
-      "bot_key": "TELEGRAM_BOT_TOKEN_3",
-      "emoji": "🔥",
-      "due_at": 1797833108.3343573,
-      "done": false
-    },
-    {
-      "chat_id": -1003928824879,
-      "message_id": 2451,
-      "bot_key": "TELEGRAM_BOT_TOKEN_2",
-      "emoji": "🤔",
-      "due_at": 1797832111.0187497,
-      "done": false
-    },
-    {
-      "chat_id": -1003928824879,
-      "message_id": 2451,
-      "bot_key": "TELEGRAM_BOT_TOKEN_3",
-      "emoji": "🔥",
-      "due_at": 1797830972.37526,
-      "done": false
-    },
-    {
-      "chat_id": -1003928824879,
-      "message_id": 2452,
-      "bot_key": "TELEGRAM_BOT_TOKEN",
-      "emoji": "🤔",
-      "due_at": 1797823669.7855167,
-      "done": false
-    },
-    {
-      "chat_id": -1003928824879,
-      "message_id": 2453,
-      "bot_key": "TELEGRAM_BOT_TOKEN",
-      "emoji": "💯",
-      "due_at": 1797825893.748889,
-      "done": false
-    },
-    {
-      "chat_id": -1003928824879,
-      "message_id": 2453,
-      "bot_key": "TELEGRAM_BOT_TOKEN_3",
-      "emoji": "💯",
-      "due_at": 1797832397.270469,
       "done": false
     },
     {
@@ -150,34 +78,10 @@
     },
     {
       "chat_id": -1003928824879,
-      "message_id": 2456,
-      "bot_key": "TELEGRAM_BOT_TOKEN_3",
-      "emoji": "😁",
-      "due_at": 1797834182.3460577,
-      "done": false
-    },
-    {
-      "chat_id": -1003928824879,
       "message_id": 2457,
       "bot_key": "TELEGRAM_BOT_TOKEN_2",
       "emoji": "🔥",
       "due_at": 1797844275.1500807,
-      "done": false
-    },
-    {
-      "chat_id": -1003928824879,
-      "message_id": 2457,
-      "bot_key": "TELEGRAM_BOT_TOKEN_3",
-      "emoji": "🤔",
-      "due_at": 1797830584.2033052,
-      "done": false
-    },
-    {
-      "chat_id": -1003928824879,
-      "message_id": 2458,
-      "bot_key": "TELEGRAM_BOT_TOKEN_2",
-      "emoji": "❤️",
-      "due_at": 1797819316.9082963,
       "done": false
     },
     {
@@ -190,42 +94,10 @@
     },
     {
       "chat_id": -1003928824879,
-      "message_id": 2459,
-      "bot_key": "TELEGRAM_BOT_TOKEN_3",
-      "emoji": "😁",
-      "due_at": 1797829036.5128462,
-      "done": false
-    },
-    {
-      "chat_id": -1003928824879,
-      "message_id": 2460,
-      "bot_key": "TELEGRAM_BOT_TOKEN",
-      "emoji": "👏",
-      "due_at": 1797815285.2301762,
-      "done": false
-    },
-    {
-      "chat_id": -1003928824879,
-      "message_id": 2460,
-      "bot_key": "TELEGRAM_BOT_TOKEN_2",
-      "emoji": "😁",
-      "due_at": 1797816384.9322872,
-      "done": false
-    },
-    {
-      "chat_id": -1003928824879,
       "message_id": 2462,
       "bot_key": "TELEGRAM_BOT_TOKEN",
       "emoji": "🎉",
       "due_at": 1797846757.457358,
-      "done": false
-    },
-    {
-      "chat_id": -1003928824879,
-      "message_id": 2463,
-      "bot_key": "TELEGRAM_BOT_TOKEN_2",
-      "emoji": "💯",
-      "due_at": 1797836172.833102,
       "done": false
     },
     {
@@ -254,25 +126,6 @@
     }
   ],
   "seen_messages": {
-    "2295": 1797226159.7938638,
-    "2296": 1797226159.7938638,
-    "2297": 1797226159.7938638,
-    "2298": 1797226159.7938638,
-    "2299": 1797226159.7938638,
-    "2300": 1797226159.7938638,
-    "2301": 1797226159.7938638,
-    "2302": 1797226159.7938638,
-    "2303": 1797226159.7938638,
-    "2304": 1797226159.7938638,
-    "2305": 1797226159.7938638,
-    "2306": 1797226159.7938638,
-    "2307": 1797226159.7938638,
-    "2308": 1797226159.7938638,
-    "2309": 1797226159.7938638,
-    "2310": 1797226159.7938638,
-    "2311": 1797226159.7938638,
-    "2312": 1797226159.7938638,
-    "2313": 1797226159.7938638,
     "2314": 1797290103.6499343,
     "2315": 1797290103.6499343,
     "2316": 1797290103.6499343,
