@@ -191,22 +191,6 @@
     },
     {
       "chat_id": -1003928824879,
-      "message_id": 2574,
-      "bot_key": "TELEGRAM_BOT_TOKEN",
-      "emoji": "👍",
-      "due_at": 1798246395.4184544,
-      "done": false
-    },
-    {
-      "chat_id": -1003928824879,
-      "message_id": 2574,
-      "bot_key": "TELEGRAM_BOT_TOKEN_3",
-      "emoji": "👍",
-      "due_at": 1798245846.7455888,
-      "done": false
-    },
-    {
-      "chat_id": -1003928824879,
       "message_id": 2575,
       "bot_key": "TELEGRAM_BOT_TOKEN",
       "emoji": "🤔",
@@ -251,22 +235,6 @@
       "bot_key": "TELEGRAM_BOT_TOKEN",
       "emoji": "🎉",
       "due_at": 1798289901.8452387,
-      "done": false
-    },
-    {
-      "chat_id": -1003928824879,
-      "message_id": 2577,
-      "bot_key": "TELEGRAM_BOT_TOKEN_2",
-      "emoji": "🔥",
-      "due_at": 1798252644.5025938,
-      "done": false
-    },
-    {
-      "chat_id": -1003928824879,
-      "message_id": 2577,
-      "bot_key": "TELEGRAM_BOT_TOKEN_3",
-      "emoji": "❤️",
-      "due_at": 1798244791.467672,
       "done": false
     },
     {
@@ -320,33 +288,9 @@
     {
       "chat_id": -1003928824879,
       "message_id": 2580,
-      "bot_key": "TELEGRAM_BOT_TOKEN",
-      "emoji": "😁",
-      "due_at": 1798243521.554822,
-      "done": false
-    },
-    {
-      "chat_id": -1003928824879,
-      "message_id": 2580,
       "bot_key": "TELEGRAM_BOT_TOKEN_2",
       "emoji": "💯",
       "due_at": 1798278538.0441272,
-      "done": false
-    },
-    {
-      "chat_id": -1003928824879,
-      "message_id": 2581,
-      "bot_key": "TELEGRAM_BOT_TOKEN_2",
-      "emoji": "🎉",
-      "due_at": 1798247516.6623263,
-      "done": false
-    },
-    {
-      "chat_id": -1003928824879,
-      "message_id": 2581,
-      "bot_key": "TELEGRAM_BOT_TOKEN_3",
-      "emoji": "❤️",
-      "due_at": 1798251552.1957839,
       "done": false
     },
     {
@@ -375,8 +319,6 @@
     }
   ],
   "seen_messages": {
-    "2429": 1797636233.6497912,
-    "2430": 1797636233.6497912,
     "2431": 1797690679.1817431,
     "2432": 1797690679.1817431,
     "2433": 1797690679.1817431,
